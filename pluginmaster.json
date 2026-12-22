@@ -1,0 +1,39 @@
+[
+  {
+    "Author": "stephenjd2-spec (based on AnoMech by Anomek)",
+    "Name": "AnoMech Dancing Mad",
+    "InternalName": "AnoMechDancingMad",
+    "AssemblyVersion": "0.5.3.1",
+    "MinimumDalamudVersion": "15.0.3.5",
+    "Description": "Standalone community build. Disable any other AnoMech plugin before installing. In an inn, type /anomech, choose Dancing Mad, pick a full phase and select your role.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad",
+    "Tags": [
+      "anomech",
+      "dancing mad",
+      "top",
+      "umad",
+      "dmu",
+      "kefka",
+      "omega",
+      "protocol",
+      "ultimate",
+      "practice",
+      "simulator"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/anomek/AnoMech/master/images/icon.png",
+    "Punchline": "Practice Dancing Mad P1-P5 with optional healing, tank mitigation and feedback.",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/stephenjd2-spec/AnoMech-Dancing-Mad/main/AnoMechDancingMad-0.5.3.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/stephenjd2-spec/AnoMech-Dancing-Mad/main/AnoMechDancingMad-0.5.3.1.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/stephenjd2-spec/AnoMech-Dancing-Mad/main/AnoMechDancingMad-0.5.3.1.zip",
+    "LastUpdate": 1797961127,
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
