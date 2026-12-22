@@ -4,7 +4,7 @@ This is a community modification of [Anomek’s AnoMech](https://github.com/anom
 
 ## Download
 
-[Download AnoMech-Dancing-Mad.zip](./AnoMech-Dancing-Mad.zip?raw=true) while signed in to GitHub with access to this private repository. If GitHub shows a file page, use **Download raw file**. This is a manual update for the original plugin. Only the stock repository URL goes in Dalamud.
+[Download AnoMech-Dancing-Mad.zip](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/raw/refs/heads/main/AnoMech-Dancing-Mad.zip) without signing in. If GitHub shows a file page, use **Download raw file**. This is a manual update for the original plugin. Only the stock repository URL goes in Dalamud.
 
 ## Install
 
@@ -13,6 +13,7 @@ This is a community modification of [Anomek’s AnoMech](https://github.com/anom
    ```text
    https://raw.githubusercontent.com/anomek/MyDalamudPlugins/master/pluginmaster.json
    ```
+
 2. Close FFXIV completely, extract this ZIP and open PowerShell in the extracted folder.
 3. Run `.\Install.ps1`. Keep this folder with the original DLL backup created by the script. To revert, close FFXIV and run `.\Install.ps1 -Restore`. The installer stops if it encounters an unknown build. A plugin update can replace the modified DLL.
 
