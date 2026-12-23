@@ -4,13 +4,11 @@ Practice all five phases of Dancing Mad. Pick **one** of the two options below. 
 
 ## Offline on Windows
 
-1. [Download the offline simulator for Windows x64](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/download/offline-v0.5.3.8/AnoMechDancingMadOffline.exe).
+1. [Download the offline simulator for Windows x64](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/download/offline-v0.5.3.10/AnoMechDancingMadOffline.exe).
 2. You'll need an updated FFXIV installation, XIVLauncher with Dalamud and a saved combat gearset. Run the regular game through XIVLauncher once after a patch.
 3. Open `AnoMechDancingMadOffline.exe`. The simulator opens in an inn without a game login. Use **Switch job / character** to change gearsets.
 
-**New in standalone 0.5.3.8** — In a solo full phase, turn on **Highlight rotation on hotbar** under **Rotation coach** or **Highlight mitigation on hotbar** under **Mitigation assist**. Blue and gold countdowns appear on your action buttons. Press the button when it says **NOW**.
-
-The offline app is unsigned and updates manually. [Release notes, setup guide and offline source](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/tag/offline-v0.5.3.8).
+The offline app is unsigned and updates manually. [Release notes, setup guide and offline source](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/tag/offline-v0.5.3.10).
 
 ## Install in Dalamud
 
@@ -137,9 +135,9 @@ The old `AnoMech-Dancing-Mad.zip` is the legacy manual patch for AnoMech 0.5.3.0
 
 ## Source and credits
 
-This is an independent community build of [AnoMech by Anomek](https://github.com/anomek/AnoMech) based on revision `d3a0bdf68f92c47ea03a8d2e4aebaefb7790e6d5`. Version 0.5.3.7 includes full phase practice, role-based damage, healing, mitigation, feedback and a separate Dalamud plugin ID.
+This is an independent community build of [AnoMech by Anomek](https://github.com/anomek/AnoMech) based on revision `d3a0bdf68f92c47ea03a8d2e4aebaefb7790e6d5`. Version 0.5.3.10 includes full phase practice, role-based damage, healing, mitigation, feedback and a separate Dalamud plugin ID.
 
-[Source for 0.5.3.7](./AnoMechDancingMad-0.5.3.7-source.zip) · [AGPL-3.0-or-later](./LICENSE.md) · [Third-party notices](./NOTICE.txt)
+[Source for 0.5.3.10](./AnoMechDancingMad-0.5.3.10-source.zip) · [AGPL-3.0-or-later](./LICENSE.md) · [Third-party notices](./NOTICE.txt)
 
 To build from source, extract the source archive and use the .NET 10 SDK with the Dalamud API 15 development files installed.
 
@@ -157,6 +155,21 @@ Match your job to your seat. Turn on **Resolve your own actions** so the sim can
 ### Move the DPS meter and rotation coach
 
 Select **Pop out DPS** or **Pop out rotation** in the main panel. You can use either window or both. Drag a title bar to move a window and drag a corner to resize it. Click **X**, **Dock DPS** or **Dock rotation** to return that section to the main panel. The sim remembers which sections you pop out.
+
+### Hotbar timers
+
+In a solo **Full phase**, turn on either timer or both.
+
+- Under **Rotation coach**, check **Highlight rotation on hotbar** to follow the next action in your cast reference.
+- Under **Mitigation assist**, check **Highlight mitigation on hotbar** to follow your own assignments on the mitigation sheet.
+
+Blue marks the next rotation action. Gold marks mitigation. With both enabled, the sheet takes priority for your assigned actions. The timer appears on the visible action button. Macros are skipped. Press the button yourself when it says **NOW**. Timers work with the rotation panel docked or popped out. Both are off by default and disabled in **Exam mode**.
+
+### Good boy coach
+
+In a solo **Full phase**, enable **Resolve your own actions**, then turn on **Mitigation assist** and **Good boy coach**. Before starting a pull, select **Preview banner** to see the message. A pink **Good boy!** banner with hearts appears at the center of your screen when you land an assigned mitigation on the correct target in time for its next use. Follow the on-screen timer for the exact press. Practice damage adds setup checks for abilities such as Deployment Tactics.
+
+The banner is silent by default. Turn on **Play praise voice** for a short, AI-generated female voice saying “Good boy!” and use **Preview praise** to hear it before a pull. Enable **Call out upcoming mits** separately for reminders using the Windows voice. Use **Test callout** to check the volume. Set **Coach volume** to zero for captions only. This optional mode is off by default and stays silent in Exam mode.
 
 ### Learn a mechanic
 
