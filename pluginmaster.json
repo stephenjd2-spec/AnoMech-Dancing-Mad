@@ -3,7 +3,7 @@
     "Author": "stephenjd2-spec (based on AnoMech by Anomek)",
     "Name": "AnoMech Dancing Mad",
     "InternalName": "AnoMechDancingMad",
-    "AssemblyVersion": "0.5.3.5",
+    "AssemblyVersion": "0.5.3.7",
     "MinimumDalamudVersion": "15.0.3.5",
     "Description": "Standalone community build. Disable any other AnoMech plugin before installing. In an inn, type /anomech, choose Dancing Mad, pick a full phase and select your role. Use /ano recap to review practice deaths.",
     "ApplicableVersion": "any",
@@ -29,10 +29,10 @@
     "IconUrl": "https://raw.githubusercontent.com/anomek/AnoMech/master/images/icon.png",
     "Punchline": "Practice Dancing Mad P1-P5 with healing, mitigation, death recaps and P5 checkpoints.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/stephenjd2-spec/AnoMech-Dancing-Mad/main/AnoMechDancingMad-0.5.3.5.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/stephenjd2-spec/AnoMech-Dancing-Mad/main/AnoMechDancingMad-0.5.3.5.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/stephenjd2-spec/AnoMech-Dancing-Mad/main/AnoMechDancingMad-0.5.3.5.zip",
-    "LastUpdate": 1797993150,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/stephenjd2-spec/AnoMech-Dancing-Mad/main/AnoMechDancingMad-0.5.3.7.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/stephenjd2-spec/AnoMech-Dancing-Mad/main/AnoMechDancingMad-0.5.3.7.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/stephenjd2-spec/AnoMech-Dancing-Mad/main/AnoMechDancingMad-0.5.3.7.zip",
+    "LastUpdate": 1798058282,
     "IsHide": false,
     "IsTestingExclusive": false
   }

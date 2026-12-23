@@ -50,6 +50,7 @@ footer{padding:20px 0}
 </table>
 <footer>
 <p>The cue includes cast time. Aim to land the action inside its window and before the deadline. <span class="gold">Gold times</span> keep the next use available. A slash means either ability counts. An effect that carries over to later hits appears once.</p>
+<p>In <a href="https://raidplan.io/plan/3wODYtApXBtYAdu0#28">Kefkabin P5 Full phase</a>, OT takes the first Surprise Holy by default. Turn off <strong>Kefkabin tank order (OT first Holy)</strong> in the simulator to follow the sheet or choose manually. Match the first Holy tank here. P3 and P4 keep their own order.</p>
 <p>Based on <a href="https://docs.google.com/spreadsheets/d/10C3ytfH3irHqkb45rchIq5oqdAs-v_OKTj57M-Twi3k/edit?gid=2110529000#gid=2110529000">Ikuya Kirishima’s Dancing Mad mitigation sheet</a>, version 6.4. The times follow the simulator’s recording. Damage and healing are estimates.</p>
 </footer>
 </main>
@@ -64,18 +65,20 @@ function draw(){
   const p=el('phase').value,j=el('job').value;
   const tank=['WAR','PLD','DRK','GNB'].includes(j), variable=tank&&['P3','P4','P5'].includes(p);
   const seat=tank?el('role').selectedIndex:({WHM:2,AST:2,SCH:3,SGE:3,DRG:4,MNK:5,BRD:6,MCH:6,DNC:6,BLM:7})[j];
-  const auto=(j==='WAR'&&seat===1)||(j==='PLD'&&seat===0);
+  const auto=p==='P5'||(j==='WAR'&&seat===1)||(j==='PLD'&&seat===0);
+  el('order').options[0].textContent=p==='P5'?'Kefkabin (OT)':'Sheet order';
   const swap=variable?(el('order').value==='auto'?Number(auto):Number(el('order').value)):0;
   el('rolelabel').hidden=!tank;
   el('orderlabel').hidden=!variable;
-  el('ordertext').textContent=p==='P4'?'P3 first invulnerability':'First invulnerability';
+  el('ordertext').textContent=p==='P5'?'First Surprise Holy':p==='P4'?'P3 first invulnerability':'First invulnerability';
   const tips=[];
   if(variable){
     const first=swap?'OT':'MT',second=swap?'MT':'OT';
     if(p==='P4') tips.push(second+' uses Reprisal on the opening autos because '+first+' used it at the end of P3.');
     else tips.push(first+' takes the first invulnerability. '+(p==='P3'?first+' takes Chaos and '+second+' takes Exdeath.':second+' starts with the boss. Provoke when Flare and Holy appear. The final Provoke cue starts a five-second countdown.'));
-    if(el('order').value==='auto') tips.push('Auto uses the simulator’s default partner and prioritizes WAR, DRK, GNB, then PLD.');
+    if(p!=='P5'&&el('order').value==='auto') tips.push('Sheet order uses the simulator’s default partner and prioritizes WAR, DRK, GNB, then PLD.');
   }
+  if(p==='P5') tips.push('For Forsaken, start south at C and follow C → 4 → 1 → 2 → 3 clockwise. The hazards still vary. If east falls early, the simulator allows a narrow crossing halfway between the holes from 2 to 3. This is a practice allowance and may be blocked in the live fight.');
   if(tank) tips.push('Use personal cooldowns on yourself unless the row says other tank.');
   if(j==='DRK') tips.push('Dark Mind and Oblation are separate actions. Oblation has two charges.');
   const heal={SGE:'Use Zoe before Eukrasian Prognosis.',SCH:'Cast Adloquium and then Deployment Tactics on the same shielded target.',WHM:'Target a tank for Aquaveil or Divine Benison.',AST:'Use Neutral Sect before Sun Sign.'};
