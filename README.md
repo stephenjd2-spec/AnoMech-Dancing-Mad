@@ -4,11 +4,11 @@ Practice all five phases of Dancing Mad. Pick **one** of the two options below. 
 
 ## Offline on Windows
 
-1. [Download the offline simulator for Windows x64](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/download/offline-v0.5.3.10/AnoMechDancingMadOffline.exe).
+1. [Download the offline simulator for Windows x64](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/download/offline-v0.5.3.12/AnoMechDancingMadOffline.exe).
 2. You'll need an updated FFXIV installation, XIVLauncher with Dalamud and a saved combat gearset. Run the regular game through XIVLauncher once after a patch.
 3. Open `AnoMechDancingMadOffline.exe`. The simulator opens in an inn without a game login. Use **Switch job / character** to change gearsets.
 
-The offline app is unsigned and updates manually. [Release notes, setup guide and offline source](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/tag/offline-v0.5.3.10).
+The offline app is unsigned and updates manually. [Release notes, setup guide and offline source](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/tag/offline-v0.5.3.12).
 
 ## Install in Dalamud
 
@@ -135,9 +135,9 @@ The old `AnoMech-Dancing-Mad.zip` is the legacy manual patch for AnoMech 0.5.3.0
 
 ## Source and credits
 
-This is an independent community build of [AnoMech by Anomek](https://github.com/anomek/AnoMech) based on revision `d3a0bdf68f92c47ea03a8d2e4aebaefb7790e6d5`. Version 0.5.3.10 includes full phase practice, role-based damage, healing, mitigation, feedback and a separate Dalamud plugin ID.
+This is an independent community build of [AnoMech by Anomek](https://github.com/anomek/AnoMech) based on revision `d3a0bdf68f92c47ea03a8d2e4aebaefb7790e6d5`. Version 0.5.3.12 includes full phase practice, role-based damage, healing, mitigation, feedback and a separate Dalamud plugin ID.
 
-[Source for 0.5.3.10](./AnoMechDancingMad-0.5.3.10-source.zip) · [AGPL-3.0-or-later](./LICENSE.md) · [Third-party notices](./NOTICE.txt)
+[Source for 0.5.3.12](./AnoMechDancingMad-0.5.3.12-source.zip) · [AGPL-3.0-or-later](./LICENSE.md) · [Third-party notices](./NOTICE.txt)
 
 To build from source, extract the source archive and use the .NET 10 SDK with the Dalamud API 15 development files installed.
 
@@ -165,11 +165,27 @@ In a solo **Full phase**, turn on either timer or both.
 
 Blue marks the next rotation action. Gold marks mitigation. With both enabled, the sheet takes priority for your assigned actions. The timer appears on the visible action button. Macros are skipped. Press the button yourself when it says **NOW**. Timers work with the rotation panel docked or popped out. Both are off by default and disabled in **Exam mode**.
 
+### Your ability effects
+
+In **Settings**, leave **Resolve your own actions** on. **Show my ground effects** adds a colored outline and countdown where you place Asylum, Sacred Soil, Earthly Star and other lasting fields. The timer follows the practice clock, including pauses and slow motion.
+
+**Show all my battle effects in practice** temporarily enables your own battle visuals during each pull. Stop the pull to restore your previous setting. Both display options start enabled. You can turn the outlines off separately.
+
 ### Good boy coach
 
-In a solo **Full phase**, enable **Resolve your own actions**, then turn on **Mitigation assist** and **Good boy coach**. Before starting a pull, select **Preview banner** to see the message. A pink **Good boy!** banner with hearts appears at the center of your screen when you land an assigned mitigation on the correct target in time for its next use. Follow the on-screen timer for the exact press. Practice damage adds setup checks for abilities such as Deployment Tactics.
+In a solo **Full phase**, enable **Resolve your own actions**, then turn on **Mitigation assist** and **Good boy coach**. Before starting a pull, select **Preview banner** to see the message. By default, a pink **Good boy!** banner with hearts appears at the center of your screen when you land an assigned mitigation on the correct target in time for its next use. Follow the on-screen timer for the exact press. Practice damage adds setup checks for abilities such as Deployment Tactics.
 
 The banner is silent by default. Turn on **Play praise voice** for a short, AI-generated female voice saying “Good boy!” and use **Preview praise** to hear it before a pull. Enable **Call out upcoming mits** separately for reminders using the Windows voice. Use **Test callout** to check the volume. Set **Coach volume** to zero for captions only. This optional mode is off by default and stays silent in Exam mode.
+
+Each **Good boy!** earns **10 points**, even with the voice muted. Previews, reminders and Exam mode award no points.
+
+Open **Good boy coach** > **Reward shop** to preview 20 unlockable items. Choose **Buy and equip** to spend points. You keep your balance and previous unlocks after updating, and you can switch between owned items for free.
+
+- Under **Colors**, pick from 13 options, including the original pink. The nine new colors are sky blue, cherry red, peach, lime, aqua, midnight blue, hot pink, snow and rainbow.
+- Under **Charms**, try **Cat paws** (20 points) or **Kitty face** (50 points). You can still choose hearts, paw prints, stars or crowns.
+- Under **Effects**, pick **Paw parade** (80 points) for walking cat prints, or choose rising hearts or shooting stars.
+
+Rewards only change the banner. They leave damage, timing and grades unchanged. Standalone and Dalamud each save your balance, purchases and equipped items in their own local settings.
 
 ### Learn a mechanic
 
