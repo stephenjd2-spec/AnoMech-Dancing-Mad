@@ -4,11 +4,13 @@ Practice all five phases of Dancing Mad. Pick **one** of the two options below. 
 
 ## Offline on Windows
 
-1. [Download the offline simulator for Windows x64](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/download/offline-v0.5.3.7/AnoMechDancingMadOffline.exe).
+1. [Download the offline simulator for Windows x64](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/download/offline-v0.5.3.8/AnoMechDancingMadOffline.exe).
 2. You'll need an updated FFXIV installation, XIVLauncher with Dalamud and a saved combat gearset. Run the regular game through XIVLauncher once after a patch.
 3. Open `AnoMechDancingMadOffline.exe`. The simulator opens in an inn without a game login. Use **Switch job / character** to change gearsets.
 
-The offline app is unsigned and updates manually. [Release notes, setup guide and offline source](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/tag/offline-v0.5.3.7).
+**New in standalone 0.5.3.8** — In a solo full phase, turn on **Highlight rotation on hotbar** under **Rotation coach** or **Highlight mitigation on hotbar** under **Mitigation assist**. Blue and gold countdowns appear on your action buttons. Press the button when it says **NOW**.
+
+The offline app is unsigned and updates manually. [Release notes, setup guide and offline source](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/tag/offline-v0.5.3.8).
 
 ## Install in Dalamud
 
