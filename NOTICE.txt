@@ -1,8 +1,8 @@
-AnoMech Dancing Mad 0.5.3.1, community build by stephenjd2-spec, December 22, 2026
+AnoMech Dancing Mad 0.5.3.3, community build by stephenjd2-spec, December 22, 2026
 Based on AnoMech 0.5.3.0 by Anomek, https://github.com/anomek/AnoMech
-Changes include full Dancing Mad phases, role-based practice, feedback and a separate Dalamud listing.
+Changes include randomized phase 5 mechanics, timed support actions, party status displays, heal numbers and phase music.
 AnoMech and this modification are distributed under AGPL-3.0-or-later (see LICENSE.md), without warranty.
-Corresponding source: https://raw.githubusercontent.com/stephenjd2-spec/AnoMech-Dancing-Mad/main/AnoMechDancingMad-0.5.3.1-source.zip
+Corresponding source: https://raw.githubusercontent.com/stephenjd2-spec/AnoMech-Dancing-Mad/main/AnoMechDancingMad-0.5.3.3-source.zip
 
 NAudio.Core and NAudio.WinMM 2.2.1 (https://github.com/naudio/NAudio)
 Copyright (c) Mark Heath 2023
