@@ -4,11 +4,11 @@ Practice all five phases of Dancing Mad. Pick **one** of the two options below. 
 
 ## Offline on Windows
 
-1. [Download the offline simulator for Windows x64](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/download/offline-v0.5.3.3/AnoMechDancingMadOffline.exe).
+1. [Download the offline simulator for Windows x64](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/download/offline-v0.5.3.4/AnoMechDancingMadOffline.exe).
 2. You'll need an updated FFXIV installation, XIVLauncher with Dalamud and a saved combat gearset. Run the regular game through XIVLauncher once after a patch.
 3. Open `AnoMechDancingMadOffline.exe`. The simulator opens in an inn without a game login. Use **Switch job / character** to change gearsets.
 
-The offline app is unsigned and updates manually. [Release notes, setup guide and offline source](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/tag/offline-v0.5.3.3).
+The offline app is unsigned and updates manually. [Release notes, setup guide and offline source](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/tag/offline-v0.5.3.4).
 
 ## Install in Dalamud
 
@@ -38,6 +38,18 @@ Turn off **Suppress scenario BGM** in AnoMech to hear the music. If your game mu
 
 For timings, [download the mitigation guide](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/raw/refs/heads/main/Mitigation.html) and open it in a browser. The simulator uses a recorded timeline. P5 rolls new assignments and bot routes each pull. Level 100 bots use estimated item level 790 HP. Damage and co-healing are estimates.
 
+## P5 checkpoints
+
+Select **Dancing Mad → P5 Full phase** and turn on **P5 checkpoints**. Keep **God mode** off. A death in single-player practice returns the party to the last checkpoint automatically, even with Auto-restart off. Turn on **Practice damage** as a healer or tank for healing and mitigation practice.
+
+There are 12 checkpoints after the start, from the opener through Forsaken. After a wipe, a three-second countdown leads back into the same pattern. Party HP, shields, active effects, mitigation checks and bot actions resume from that point. Personal cooldowns and job gauges start fresh. The final enrage ends the attempt. Press **Restart** to roll a new pull from the beginning.
+
+## Death recap
+
+Click **Death recap**, click the link in the death message or type `/ano recap`. Select a party member and a death, then hover an event for HP changes, mitigation, absorbs, overhealing and statuses. **Copy recap** copies the last ten visible events. God mode records lethal mistakes without forcing a reset.
+
+The last 64 simulated deaths stay in memory across restarts until the plugin closes. Full damage numbers require Practice damage. A mechanic that kills directly shows its cause.
+
 ## Switching from another version
 
 If you already have another version of AnoMech, disable it in `/xlplugins` before enabling this one. You can leave it installed. The two versions share commands and have separate settings. For multiplayer, everyone needs the same build.
@@ -46,13 +58,13 @@ The old `AnoMech-Dancing-Mad.zip` is the legacy manual patch for AnoMech 0.5.3.0
 
 ## Source and credits
 
-This is an independent community build of [AnoMech by Anomek](https://github.com/anomek/AnoMech) based on revision `d3a0bdf68f92c47ea03a8d2e4aebaefb7790e6d5`. Version 0.5.3.3 includes full phase practice, role-based damage, healing, mitigation, feedback and a separate Dalamud plugin ID.
+This is an independent community build of [AnoMech by Anomek](https://github.com/anomek/AnoMech) based on revision `d3a0bdf68f92c47ea03a8d2e4aebaefb7790e6d5`. Version 0.5.3.4 includes full phase practice, role-based damage, healing, mitigation, feedback and a separate Dalamud plugin ID.
 
-[Source for 0.5.3.3](./AnoMechDancingMad-0.5.3.3-source.zip) · [AGPL-3.0-or-later](./LICENSE.md) · [Third-party notices](./NOTICE.txt)
+[Source for 0.5.3.4](./AnoMechDancingMad-0.5.3.4-source.zip) Â· [AGPL-3.0-or-later](./LICENSE.md) Â· [Third-party notices](./NOTICE.txt)
 
 To build from source, extract the source archive and use the .NET 10 SDK with the Dalamud API 15 development files installed.
 
 ```text
 dotnet build AnoMech/AnoMech.csproj -c Release -p:DebugType=None -p:DebugSymbols=false
-dotnet test tests/AnoMech.Tests -c Release --filter "FullyQualifiedName~FullPhase|FullyQualifiedName~RecordedPhaseTests|FullyQualifiedName~SupportTimelineTests|FullyQualifiedName~PracticeHud|FullyQualifiedName~Umad|FullyQualifiedName~ScenarioSessionTests"
+dotnet test tests/AnoMech.Tests -c Release --filter "FullyQualifiedName~DeathRecap|FullyQualifiedName~FullPhase|FullyQualifiedName~RecordedPhaseTests|FullyQualifiedName~SupportTimelineTests|FullyQualifiedName~PracticeHud|FullyQualifiedName~Umad|FullyQualifiedName~ScenarioSessionTests"
 ```
