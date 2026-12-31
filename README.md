@@ -1,14 +1,14 @@
 # AnoMech Dancing Mad
 
-Practice Dancing Mad one phase at a time or play all five phases in one solo pull. Pick **one** of the two options below. Both work without installing the original AnoMech or running PowerShell.
+Play Dancing Mad **P5 Full phase** with friends, or practice any phase or the entire fight solo. Pick **one** of the two options below. Both work without installing the original AnoMech or running PowerShell.
 
 ## Offline on Windows
 
-1. [Download the offline simulator for Windows x64](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/download/offline-v0.5.3.13/AnoMechDancingMadOffline.exe).
+1. [Download the offline simulator for Windows x64](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/download/offline-v0.5.3.14/AnoMechDancingMadOffline.exe).
 2. You'll need an updated FFXIV installation, XIVLauncher with Dalamud and a saved combat gearset. Run the regular game through XIVLauncher once after a patch.
 3. Open `AnoMechDancingMadOffline.exe`. The simulator opens in an inn without a game login. Use **Switch job / character** to change gearsets.
 
-The offline app is unsigned and updates manually. [Release notes, setup guide and offline source](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/tag/offline-v0.5.3.13).
+The offline app is unsigned and updates manually. [Release notes, setup guide and offline source](https://github.com/stephenjd2-spec/AnoMech-Dancing-Mad/releases/tag/offline-v0.5.3.14).
 
 ## Install in Dalamud
 
@@ -27,9 +27,19 @@ The offline app is unsigned and updates manually. [Release notes, setup guide an
 If you installed through Dalamud, go to an inn room and type `/anomech`. In either version, open **Dancing Mad**.
 
 - For one solo pull, choose **Full fight · P1–P5**. The simulator moves through all five phases automatically. **Restart** always returns to P1, and P5 checkpoints are skipped.
-- To work on one phase, choose P1 through P5 and select **Full phase**. Pick P5 this way if you want checkpoints.
+- To work on one phase, choose P1 through P5 and select **Full phase**. Pick P5 this way in solo practice to use checkpoints.
 
-Choose your role and press **Start**.
+For solo practice, choose your role and press **Start**.
+
+### P5 multiplayer
+
+1. Everyone should use the same 0.5.3.14 build. Use the offline app together or use the Dalamud plugin together.
+2. One player opens **Multiplayer**, clicks **Host** and shares the session code.
+3. Friends open **Multiplayer**, enter the code and click **Join**.
+4. In **Party**, each player clicks **Take** beside their role. Bots fill the open seats.
+5. The host picks **Dancing Mad → P5 Full phase** and clicks **Start**.
+
+**Full fight · P1–P5**, checkpoints, coaching and **Practice damage** are solo options. Starting P5 again in multiplayer takes the group back to the start of P5.
 
 ### Solo practice
 
@@ -140,9 +150,9 @@ The old `AnoMech-Dancing-Mad.zip` is the legacy manual patch for AnoMech 0.5.3.0
 
 ## Source and credits
 
-This is an independent community build of [AnoMech by Anomek](https://github.com/anomek/AnoMech) based on revision `d3a0bdf68f92c47ea03a8d2e4aebaefb7790e6d5`. Version 0.5.3.13 includes solo full fight and individual phase practice, role-based damage, healing, mitigation, feedback and a separate Dalamud plugin ID.
+This is an independent community build of [AnoMech by Anomek](https://github.com/anomek/AnoMech) based on revision `d3a0bdf68f92c47ea03a8d2e4aebaefb7790e6d5`. Version 0.5.3.14 includes multiplayer P5, solo full fight and individual phase practice, role-based damage, healing, mitigation, feedback and a separate Dalamud plugin ID.
 
-[Source for 0.5.3.13](./AnoMechDancingMad-0.5.3.13-source.zip) · [AGPL-3.0-or-later](./LICENSE.md) · [Third-party notices](./NOTICE.txt)
+[Source for 0.5.3.14](./AnoMechDancingMad-0.5.3.14-source.zip) · [AGPL-3.0-or-later](./LICENSE.md) · [Third-party notices](./NOTICE.txt)
 
 To build from source, extract the source archive and use the .NET 10 SDK with the Dalamud API 15 development files installed.
 
@@ -158,7 +168,7 @@ In either app, open **Dancing Mad** and choose how to practice with bots.
 - **Full fight · P1–P5** runs all five phases in one solo pull. **Restart** takes you back to P1. The simulator skips P5 checkpoints for this run.
 - To repeat one phase, pick P1 through P5 and choose **Full phase**. Choose P5 this way to use checkpoints.
 
-Select your role and open **Practice tools**. These tools are unavailable in multiplayer.
+For solo practice, select your role and open **Practice tools**. For multiplayer, the host selects **P5 Full phase** and everyone takes a seat in **Party**. Coaching, practice damage and checkpoints are solo options.
 
 Match your job to your seat. Turn on **Resolve your own actions** so the sim can track casts. Tanks and healers should also enable **Practice damage**. Leave **Missed mitigation kills me** unchecked to feel the damage from a missed cooldown without forcing a death.
 
